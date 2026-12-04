@@ -9,7 +9,7 @@
 6. Stop the Program
 ## PROGRAM
 
-**Client,py** 
+**Client.y** 
 ```
 import socket 
 s=socket.socket() 
